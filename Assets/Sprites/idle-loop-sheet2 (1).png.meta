@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: b2e182dce6738ce4cbd8df6912bde35f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7556357309553543290
+    second: idle-loop-sheet2 (1)_0
+  - first:
+      213: 7866628538673142637
+    second: idle-loop-sheet2 (1)_1
+  - first:
+      213: -3896975657255184535
+    second: idle-loop-sheet2 (1)_2
+  - first:
+      213: 5050778664536107842
+    second: idle-loop-sheet2 (1)_3
+  - first:
+      213: 3113067396139096390
+    second: idle-loop-sheet2 (1)_4
+  - first:
+      213: -5899345016745642506
+    second: idle-loop-sheet2 (1)_5
+  - first:
+      213: -4297614524890530576
+    second: idle-loop-sheet2 (1)_6
+  - first:
+      213: 7858761086534377864
+    second: idle-loop-sheet2 (1)_7
+  - first:
+      213: -7177994560910776529
+    second: idle-loop-sheet2 (1)_8
+  - first:
+      213: 1953579769599885737
+    second: idle-loop-sheet2 (1)_9
+  - first:
+      213: 1723810700852253283
+    second: idle-loop-sheet2 (1)_10
+  - first:
+      213: 3468996724150827085
+    second: idle-loop-sheet2 (1)_11
+  - first:
+      213: -1382739875661015444
+    second: idle-loop-sheet2 (1)_12
+  - first:
+      213: -5917038146026543314
+    second: idle-loop-sheet2 (1)_13
+  - first:
+      213: -8543121935311357068
+    second: idle-loop-sheet2 (1)_14
+  - first:
+      213: 7227759582591582089
+    second: idle-loop-sheet2 (1)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6877220ff0d622790800000000000000
+      internalID: -7556357309553543290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_1
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 4520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b109b0af0eb2d60800000000000000
+      internalID: 7866628538673142637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_2
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 4520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967d5fa69492be9c0800000000000000
+      internalID: -3896975657255184535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_3
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 4520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bebca6f68f71640800000000000000
+      internalID: 5050778664536107842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3020
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64998b49d46d33b20800000000000000
+      internalID: 3113067396139096390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_5
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 3020
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5b76d96f0512ea0800000000000000
+      internalID: -5899345016745642506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_6
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 3020
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc375efb5ecb54c0800000000000000
+      internalID: -4297614524890530576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 3020
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8816b89129def0d60800000000000000
+      internalID: 7858761086534377864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f272a3d3af3a26c90800000000000000
+      internalID: -7177994560910776529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1046f23728c1b10800000000000000
+      internalID: 1953579769599885737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_10
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362d05403b43ce710800000000000000
+      internalID: 1723810700852253283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_11
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1520
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48f00e142a542030800000000000000
+      internalID: 3468996724150827085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66157eb8658fcce0800000000000000
+      internalID: -1382739875661015444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 20
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27e6afe72572eda0800000000000000
+      internalID: -5917038146026543314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_14
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 20
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b3becfcdbb07980800000000000000
+      internalID: -8543121935311357068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle-loop-sheet2 (1)_15
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 20
+        width: 486
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ffb4acb092e4460800000000000000
+      internalID: 7227759582591582089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5527673b7492774d9854d69e8c934c4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      idle-loop-sheet2 (1)_0: -7556357309553543290
+      idle-loop-sheet2 (1)_1: 7866628538673142637
+      idle-loop-sheet2 (1)_10: 1723810700852253283
+      idle-loop-sheet2 (1)_11: 3468996724150827085
+      idle-loop-sheet2 (1)_12: -1382739875661015444
+      idle-loop-sheet2 (1)_13: -5917038146026543314
+      idle-loop-sheet2 (1)_14: -8543121935311357068
+      idle-loop-sheet2 (1)_15: 7227759582591582089
+      idle-loop-sheet2 (1)_2: -3896975657255184535
+      idle-loop-sheet2 (1)_3: 5050778664536107842
+      idle-loop-sheet2 (1)_4: 3113067396139096390
+      idle-loop-sheet2 (1)_5: -5899345016745642506
+      idle-loop-sheet2 (1)_6: -4297614524890530576
+      idle-loop-sheet2 (1)_7: 7858761086534377864
+      idle-loop-sheet2 (1)_8: -7177994560910776529
+      idle-loop-sheet2 (1)_9: 1953579769599885737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

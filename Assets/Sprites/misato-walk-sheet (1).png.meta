@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 6192fecf4620c4a499d3a0a6a652a89b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3300778823467332245
+    second: misato-walk-sheet (1)_0
+  - first:
+      213: 685030368645545024
+    second: misato-walk-sheet (1)_1
+  - first:
+      213: 4496797012655550228
+    second: misato-walk-sheet (1)_2
+  - first:
+      213: -5522330107616520042
+    second: misato-walk-sheet (1)_3
+  - first:
+      213: 658099696978816373
+    second: misato-walk-sheet (1)_4
+  - first:
+      213: 7526544557724589992
+    second: misato-walk-sheet (1)_5
+  - first:
+      213: -8482529023266034026
+    second: misato-walk-sheet (1)_6
+  - first:
+      213: 5164597579888997808
+    second: misato-walk-sheet (1)_7
+  - first:
+      213: 6779611769444526195
+    second: misato-walk-sheet (1)_8
+  - first:
+      213: -3523765068219456711
+    second: misato-walk-sheet (1)_9
+  - first:
+      213: 590459634801814805
+    second: misato-walk-sheet (1)_10
+  - first:
+      213: 3190223309861415246
+    second: misato-walk-sheet (1)_11
+  - first:
+      213: 3874234047235107409
+    second: misato-walk-sheet (1)_12
+  - first:
+      213: 1880211841682233107
+    second: misato-walk-sheet (1)_13
+  - first:
+      213: 4992260102798891009
+    second: misato-walk-sheet (1)_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8dc257d4b87314d90f715007575dc1
+      internalID: -431802448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 4524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0bfcc8ee0e3684ea516ab3f31e99f3
+      internalID: -460094572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 4524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bac90b2f8dfdb14794509a8301e0859
+      internalID: 532524986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_3
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 4524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f167520a7976604e8d8ec64d1538aa1
+      internalID: 286513060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3024
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58127bee1c9a8e940a8337d4c46ed2dd
+      internalID: 543277036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 3024
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4aa536fbe4f58d4584b3dd80b32a80d
+      internalID: 211166406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 3024
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11a7e9e0ce22e04db5193b77c8fcb10
+      internalID: -1849549371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 3024
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c500d88f783b149b68804fe3be9d36
+      internalID: 202258362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bed7b85623420e478bac5e44924be70
+      internalID: 996423668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_9
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc92bb2907f0cf4eb7b88bcb6ab6504
+      internalID: 794206963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_10
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ca8d22a8e8c574e9572292f4aaf08b
+      internalID: 1347057251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_11
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 1524
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334ef2d9baea4ea47841d55a9edc6a4a
+      internalID: -20314906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9df9fb74c47554989508f806727ccc
+      internalID: -1349391540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_13
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 24
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e848d59b49c0e43ba7468f346ecbe7
+      internalID: 100042648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: misato-walk-sheet (1)_14
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 24
+        width: 825
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907b4714e11e06b439cd61fd25fb60d0
+      internalID: -1279192930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09211be989ddd23438c95080076f691f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      misato-walk-sheet (1)_0: -431802448
+      misato-walk-sheet (1)_1: -460094572
+      misato-walk-sheet (1)_10: 1347057251
+      misato-walk-sheet (1)_11: -20314906
+      misato-walk-sheet (1)_12: -1349391540
+      misato-walk-sheet (1)_13: 100042648
+      misato-walk-sheet (1)_14: -1279192930
+      misato-walk-sheet (1)_2: 532524986
+      misato-walk-sheet (1)_3: 286513060
+      misato-walk-sheet (1)_4: 543277036
+      misato-walk-sheet (1)_5: 211166406
+      misato-walk-sheet (1)_6: -1849549371
+      misato-walk-sheet (1)_7: 202258362
+      misato-walk-sheet (1)_8: 996423668
+      misato-walk-sheet (1)_9: 794206963
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
