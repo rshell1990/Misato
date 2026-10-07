@@ -4555,7 +4555,6 @@ GameObject:
   - component: {fileID: 1194498244}
   - component: {fileID: 1194498243}
   - component: {fileID: 1194498245}
-  - component: {fileID: 1194498248}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -4669,18 +4668,11 @@ MonoBehaviour:
   normalGravity: 6
   fallGravity: 16
   jumpGravity: 2
-  facingDirection: 1
-  moveInput: {x: 0, y: 0}
-  runPressed: 0
-  jumpPressed: 0
-  jumpReleased: 0
-  attackPressed: 0
   groundCheck: {fileID: 713068277}
   groundCheckRadius: 0.5
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  isGrounded: 0
   slideDuration: 0.6
   slideSpeed: 0
   slideStopDuration: 0.15
@@ -4718,20 +4710,6 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 519420031}
---- !u!114 &1194498248
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1194498238}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a23b0d0e0a96054e885e4bcc4e3f721, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 10
-  health: 0
 --- !u!1 &1277951174
 GameObject:
   m_ObjectHideFlags: 0
@@ -4956,7 +4934,6 @@ GameObject:
   - component: {fileID: 1512234120}
   - component: {fileID: 1512234121}
   - component: {fileID: 1512234123}
-  - component: {fileID: 1512234122}
   m_Layer: 8
   m_Name: Enemy Sprite
   m_TagString: Untagged
@@ -5034,21 +5011,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1512234122
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1512234119}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7fb1ec23f6afedc438e53ade9167572c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  damage: 2
-  playerHealth: {fileID: 0}
-  playerMovement: {fileID: 0}
 --- !u!70 &1512234123
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -5322,6 +5284,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   health: 0
   maxHealth: 10
+  startAtMaxHealth: 1
 --- !u!70 &1779630135
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -5538,9 +5501,6 @@ GameObject:
   - component: {fileID: 1913305879}
   - component: {fileID: 1913305880}
   - component: {fileID: 1913305881}
-  - component: {fileID: 1913305883}
-  - component: {fileID: 1913305884}
-  - component: {fileID: 1913305885}
   m_Layer: 8
   m_Name: Enemy
   m_TagString: Enemy
@@ -5639,54 +5599,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.4060855, y: 1.7018988}
   m_EdgeRadius: 0
---- !u!114 &1913305883
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1913305878}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 818c3087c0ab1f44abfbcc83c7761005, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemyHealth: 4
-  enemyRb: {fileID: 1913305880}
-  delayTime: 0.15
---- !u!114 &1913305884
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1913305878}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf00821322e4bbf4db4625b251cc77c0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  <FacingDirection>k__BackingField: 1
-  <RB>k__BackingField: {fileID: 0}
-  Config: {fileID: 11400000, guid: 7448cde41e312f441ab8ed11ff344934, type: 2}
-  <Senses>k__BackingField: {fileID: 0}
-  <StateMachine>k__BackingField: {fileID: 0}
---- !u!114 &1913305885
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1913305878}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af146fcc99d7f72449832f7ac2944642, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemy: {fileID: 0}
-  config: {fileID: 11400000, guid: 7448cde41e312f441ab8ed11ff344934, type: 2}
-  groundCheck: {fileID: 391432348}
-  wallCheck: {fileID: 683189805}
 --- !u!1 &2108777999
 GameObject:
   m_ObjectHideFlags: 0

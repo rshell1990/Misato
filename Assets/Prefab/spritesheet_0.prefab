@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 8392862585920200121}
   - component: {fileID: 468586655422940267}
   - component: {fileID: 2972366553571142250}
-  - component: {fileID: 6328922949794420009}
   m_Layer: 0
   m_Name: spritesheet_0
   m_TagString: Untagged
@@ -154,21 +153,3 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &6328922949794420009
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9136232394613951695}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b47b2410d88db8a4db097c8a5c508c05, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  projectileRb: {fileID: 2972366553571142250}
-  speed: 10
-  projectileLife: 2
-  projectileCount: 0
-  playerMovement: {fileID: 0}
-  facingRight: 0

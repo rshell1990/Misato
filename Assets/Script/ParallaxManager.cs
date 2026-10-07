@@ -29,7 +29,7 @@ public class ParallaxManager : MonoBehaviour
     {
         Vector3 cameraDelta = camTransform.position - lastCameraPosition;
 
-        foreach(ParallaxLayer layer in layers)
+        foreach (ParallaxLayer layer in layers)
         {
             float moveX = cameraDelta.x * layer.parallaxFactor;
             float moveY = cameraDelta.y * layer.parallaxFactor;

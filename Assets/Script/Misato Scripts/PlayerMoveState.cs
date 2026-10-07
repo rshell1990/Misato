@@ -15,8 +15,14 @@ public class PlayerMoveState : PlayerState
     {
         base.Update();
 
-        if (AttackPressed&& combat.CanAttack)
-            player.ChangeState(player.attackState);
+        if (AttackPressed)
+        {
+            if (combat.CanAttack)
+            {
+                player.ConsumeAttackPress();
+                player.ChangeState(player.attackState);
+            }
+        }
 
         else if (JumpPressed)
         {

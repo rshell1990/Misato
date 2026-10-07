@@ -4,9 +4,9 @@ public class PlayerIdleState : PlayerState
 {
 
 
-    public PlayerIdleState (Player player) : base(player) { }
+    public PlayerIdleState(Player player) : base(player) { }
 
-        public override void Enter()
+    public override void Enter()
     {
         anim.SetBool("isIdle", true);
         rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
@@ -17,10 +17,16 @@ public class PlayerIdleState : PlayerState
     {
         base.Update();
 
-        if (AttackPressed && combat.CanAttack)
-            player.ChangeState(player.attackState);
+        if (AttackPressed)
+        {
+            if (combat.CanAttack)
+            {
+                player.ConsumeAttackPress();
+                player.ChangeState(player.attackState);
+            }
+        }
 
-        else if(JumpPressed)
+        else if (JumpPressed)
         {
             JumpPressed = false;
             player.ChangeState(player.jumpState);

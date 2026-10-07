@@ -31,7 +31,7 @@ public class PlayerJumpState : PlayerState
 
         player.ApplyVariableGravity();
 
-        if(JumpReleased && rb.linearVelocity.y > 0)
+        if (JumpReleased && rb.linearVelocity.y > 0)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * player.jumpCutMultiplier);
             JumpReleased = false;
@@ -46,7 +46,7 @@ public class PlayerJumpState : PlayerState
     {
         base.Exit();
 
-        anim.SetBool("isJumping", false); 
+        anim.SetBool("isJumping", false);
     }
 
 }
