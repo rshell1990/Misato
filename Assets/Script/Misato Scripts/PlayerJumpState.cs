@@ -38,7 +38,10 @@ public class PlayerJumpState : PlayerState
         }
 
         float speed = RunPressed ? player.runSpeed : player.walkSpeed;
-        rb.linearVelocity = new Vector2(speed * player.facingDirection, rb.linearVelocity.y);
+        float horizontalVelocity = Mathf.Abs(MoveInput.x) > Player.InputDeadzone
+            ? speed * (MoveInput.x > 0f ? 1f : -1f)
+            : 0f;
+        rb.linearVelocity = new Vector2(horizontalVelocity, rb.linearVelocity.y);
     }
 
 

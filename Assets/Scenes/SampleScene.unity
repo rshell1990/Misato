@@ -4555,6 +4555,8 @@ GameObject:
   - component: {fileID: 1194498244}
   - component: {fileID: 1194498243}
   - component: {fileID: 1194498245}
+  - component: {fileID: 1194498248}
+  - component: {fileID: 1194498249}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -4680,6 +4682,33 @@ MonoBehaviour:
   slideOffset: {x: 0, y: 0}
   normalHeight: 1.7
   normalOffset: {x: -0.002, y: -0.03}
+--- !u!114 &1194498248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1194498238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb97eac618949a45b237ee1da39192c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  health: 10
+  maxHealth: 10
+  startAtMaxHealth: 1
+--- !u!114 &1194498249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1194498238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e9db2ba7817491dac626a9d43fe1783, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
 --- !u!114 &1194498246
 MonoBehaviour:
   m_ObjectHideFlags: 0

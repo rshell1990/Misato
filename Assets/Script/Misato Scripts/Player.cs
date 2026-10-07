@@ -8,6 +8,7 @@ using UnityEngine.InputSystem;
 /// independently (Single Responsibility Principle).
 /// </summary>
 [RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Health))]
 public sealed class Player : MonoBehaviour
 {
     /// <summary>Minimum |value| considered non-zero for gravity, facing and input decisions.</summary>
@@ -19,6 +20,7 @@ public sealed class Player : MonoBehaviour
     public PlayerJumpState jumpState;
     public PlayerMoveState moveState;
     public PlayerAttackState attackState;
+    public PlayerGameOverState gameOverState;
 
     [Header("Core Components")]
     public Combat combat;
@@ -81,6 +83,7 @@ public sealed class Player : MonoBehaviour
         jumpState = new PlayerJumpState(this);
         moveState = new PlayerMoveState(this);
         attackState = new PlayerAttackState(this);
+        gameOverState = new PlayerGameOverState(this);
 
         slide = new PlayerSlideController(this, input);
         visuals = new PlayerVisuals(this);
@@ -138,6 +141,7 @@ public sealed class Player : MonoBehaviour
 
     public void OnMove(InputValue value) => input.SetMove(value.Get<Vector2>());
     public void OnRun(InputValue value) => input.RunPressed = value.isPressed;
+    public void OnSprint(InputValue value) => OnRun(value);
     public void OnAttack(InputValue value) => input.AttackPressed = value.isPressed;
 
     /// <summary>Returns true if an attack press is pending and clears it.</summary>
