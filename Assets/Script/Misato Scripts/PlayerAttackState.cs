@@ -10,7 +10,17 @@ public class PlayerAttackState : PlayerState
     {
         base.Enter();
         anim.SetBool(IsAttackingParameter, true);
-        rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+        // Kill horizontal drift without a hard velocity snap. Zeroing the velocity here
+        // would make a run-in attack stop dead on the first frame; braking through the
+        // shared acceleration model instead reads as the character planting their feet.
+        player.MoveHorizontally(0f);
+    }
+
+    public override void FixedUpdate()
+    {
+        base.FixedUpdate();
+
+        player.MoveHorizontally(0f);
     }
 
     public override void AttackAnimationFinished()

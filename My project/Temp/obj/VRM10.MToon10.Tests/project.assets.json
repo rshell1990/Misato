@@ -1,0 +1,110 @@
+{
+  "version": 4,
+  "targets": {
+    "netstandard2.1": {
+      "UniGLTF.Utils/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/UniGLTF.Utils.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/UniGLTF.Utils.dll": {}
+        }
+      },
+      "VRM10.MToon10/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "UniGLTF.Utils": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/VRM10.MToon10.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VRM10.MToon10.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UniGLTF.Utils/1.0.0": {
+      "type": "project",
+      "path": "UniGLTF.Utils.csproj",
+      "msbuildProject": "UniGLTF.Utils.csproj"
+    },
+    "VRM10.MToon10/1.0.0": {
+      "type": "project",
+      "path": "VRM10.MToon10.csproj",
+      "msbuildProject": "VRM10.MToon10.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "netstandard2.1": [
+      "VRM10.MToon10 >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Fitz\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\Github\\Misato\\My project\\VRM10.MToon10.Tests.csproj",
+      "projectName": "VRM10.MToon10.Tests",
+      "projectPath": "E:\\Github\\Misato\\My project\\VRM10.MToon10.Tests.csproj",
+      "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+      "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\VRM10.MToon10.Tests\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "netstandard2.1"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "projectReferences": {
+            "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj": {
+              "projectPath": "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "netstandard2.1": {
+        "framework": "netstandard2.1",
+        "targetAlias": "netstandard2.1",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

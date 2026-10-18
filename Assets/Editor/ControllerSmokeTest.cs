@@ -134,7 +134,13 @@ public static class ControllerSmokeTest
             }
 
             step++;
-            nextStep = EditorApplication.timeSinceStartup + (step == 6 || step == 8 ? 1.5 : 0.2);
+            // Horizontal movement steps get a longer window: momentum is now preserved through
+            // direction changes (deceleration ramps to zero before reversing), so a reversal needs
+            // time to settle before the displacement assertion is meaningful.
+            double interval = step == 6 || step == 8 ? 1.5
+                : step == 2 || step == 3 ? 0.6
+                : 0.2;
+            nextStep = EditorApplication.timeSinceStartup + interval;
         }
         catch (Exception exception)
         {

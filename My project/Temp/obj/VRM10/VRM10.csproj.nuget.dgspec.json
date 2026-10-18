@@ -1,0 +1,567 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Github\\Misato\\My project\\VRM10.csproj": {}
+  },
+  "projects": {
+    "E:\\Github\\Misato\\My project\\FastSpringBone10.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\FastSpringBone10.csproj",
+        "projectName": "FastSpringBone10",
+        "projectPath": "E:\\Github\\Misato\\My project\\FastSpringBone10.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\FastSpringBone10\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj",
+        "projectName": "SpringBoneJobs",
+        "projectPath": "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\SpringBoneJobs\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\UniGLTF.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\UniGLTF.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\UniGLTF.csproj",
+        "projectName": "UniGLTF",
+        "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\UniGLTF\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\UniGLTF.UniUnlit.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.UniUnlit.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\UniGLTF.UniUnlit.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\UniGLTF.UniUnlit.csproj",
+        "projectName": "UniGLTF.UniUnlit",
+        "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.UniUnlit.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\UniGLTF.UniUnlit\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj",
+        "projectName": "UniGLTF.Utils",
+        "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\UniGLTF.Utils\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\UniHumanoid.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\UniHumanoid.csproj",
+        "projectName": "UniHumanoid",
+        "projectPath": "E:\\Github\\Misato\\My project\\UniHumanoid.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\UniHumanoid\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\VRM10.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\VRM10.csproj",
+        "projectName": "VRM10",
+        "projectPath": "E:\\Github\\Misato\\My project\\VRM10.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\VRM10\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\FastSpringBone10.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\FastSpringBone10.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\SpringBoneJobs.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniGLTF.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniHumanoid.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniHumanoid.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\VrmLib.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\VrmLib.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj",
+        "projectName": "VRM10.MToon10",
+        "projectPath": "E:\\Github\\Misato\\My project\\VRM10.MToon10.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\VRM10.MToon10\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Github\\Misato\\My project\\VrmLib.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Github\\Misato\\My project\\VrmLib.csproj",
+        "projectName": "VrmLib",
+        "projectPath": "E:\\Github\\Misato\\My project\\VrmLib.csproj",
+        "packagesPath": "C:\\Users\\Fitz\\.nuget\\packages\\",
+        "outputPath": "E:\\Github\\Misato\\My project\\Temp\\obj\\VrmLib\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Fitz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "E:\\Github\\Misato\\My project\\UniGLTF.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.csproj"
+              },
+              "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj": {
+                "projectPath": "E:\\Github\\Misato\\My project\\UniGLTF.Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

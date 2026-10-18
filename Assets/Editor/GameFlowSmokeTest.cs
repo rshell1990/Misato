@@ -56,7 +56,7 @@ public static class GameFlowSmokeTest
         try
         {
             Require(EditorApplication.timeSinceStartup < deadline, "Game flow smoke test timed out.");
-            if (step == 10 && !EditorApplication.isPlaying)
+            if (step == 11 && !EditorApplication.isPlaying)
             {
                 Require(Time.timeScale == 1f, "Quit must restore time scale.");
                 Debug.Log("Game flow smoke test PASSED: death, pause, controller navigation, retry, main menu, play, quit.");
@@ -119,12 +119,21 @@ public static class GameFlowSmokeTest
                     Click("Play");
                     break;
                 case 8:
-                    Require(SceneManager.GetActiveScene().name == GameFlow.GameplayScene, "Play must load gameplay.");
-                    Player restarted = UnityEngine.Object.FindFirstObjectByType<Player>();
-                    Require(restarted != null && restarted.enabled, "Play must create a playable character.");
-                    restarted.GetComponent<Health>().ChangeHealth(-100);
+                    Require(SceneManager.GetActiveScene().name == GameFlow.TutorialScene, "Play must load the tutorial first.");
+                    Player tutorialPlayer = UnityEngine.Object.FindFirstObjectByType<Player>();
+                    Require(tutorialPlayer != null && tutorialPlayer.enabled, "Play must create a playable character in the tutorial.");
+                    TutorialDirector director = tutorialPlayer.GetComponent<TutorialDirector>();
+                    Require(director != null && director.steps.Length > 0, "The tutorial must introduce the controls.");
+                    Require(director.nextScene == GameFlow.GameplayScene, "The tutorial must hand off to gameplay.");
+                    SceneManager.LoadScene(GameFlow.GameplayScene);
                     break;
                 case 9:
+                    Require(SceneManager.GetActiveScene().name == GameFlow.GameplayScene, "Gameplay must follow the tutorial.");
+                    Player restarted = UnityEngine.Object.FindFirstObjectByType<Player>();
+                    Require(restarted != null && restarted.enabled, "Gameplay must create a playable character.");
+                    restarted.GetComponent<Health>().ChangeHealth(-100);
+                    break;
+                case 10:
                     Click("Quit");
                     break;
             }

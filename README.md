@@ -3,9 +3,16 @@ AdultSpaceAdventure
 
 ## Controls
 
-Open `Assets/Scenes/SampleScene.unity` and enter Play Mode. Focus the Game view
-before playing. Unity's Input System switches automatically between keyboard/mouse
-and a supported gamepad, including Xbox and PlayStation controllers.
+Play starts in the placeholder first level, `Assets/Scenes/TutorialScene.unity`, which
+introduces each control one at a time. A banner in the top-left names the current
+action and its keyboard and controller buttons; the level waits until you actually
+perform it, then advances to the next control. Clear all five prompts and the run
+continues into `Assets/Scenes/SampleScene.unity`.
+
+You can also open `Assets/Scenes/SampleScene.unity` directly and enter Play Mode.
+Focus the Game view before playing. Unity's Input System switches automatically
+between keyboard/mouse and a supported gamepad, including Xbox and PlayStation
+controllers.
 
 | Action | Keyboard / mouse | Xbox | PlayStation |
 | --- | --- | --- | --- |
@@ -17,6 +24,14 @@ and a supported gamepad, including Xbox and PlayStation controllers.
 Releasing horizontal input stops horizontal movement, including during a jump.
 Connect the controller before or during play; press a gameplay button or move the
 left stick to switch to it.
+
+### Tutorial smoke test
+
+In Unity, choose **Tools > Misato > Run Tutorial Smoke Test** with Play Mode off and
+no unsaved scene changes. The test opens `TutorialScene`, enters Play Mode, and uses
+a virtual gamepad to confirm the director teaches move, sprint, jump, attack and
+slide in order and only advances once each action is performed. Results appear in
+the Console; Play Mode stops afterward.
 
 ### Controller smoke test
 
@@ -30,8 +45,9 @@ This is automated input verification, not a substitute for testing a physical co
 ## Game Over and main menu
 
 Builds start in `Assets/Scenes/MainMenu.unity`, with Play and Quit options.
-Play loads SampleScene. Misato starts with 10 health; when her `Health` component
-reaches zero, she enters the Game Over state and the level pauses.
+Play loads the tutorial first level, which hands off to SampleScene once every
+control has been introduced. Misato starts with 10 health; when her `Health`
+component reaches zero, she enters the Game Over state and the level pauses.
 
 - **Retry** reloads the current level with full health.
 - **Main Menu** returns to the menu.

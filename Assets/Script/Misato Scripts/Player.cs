@@ -40,6 +40,16 @@ public sealed class Player : MonoBehaviour
     public float fallGravity;
     public float jumpGravity;
 
+    [Tooltip("How quickly horizontal speed ramps up to the target. Higher = snappier, lower = heavier.")]
+    public float acceleration = 60f;
+
+    [Tooltip("How quickly horizontal speed bleeds off when there is no input or the direction changes.")]
+    public float deceleration = 45f;
+
+    [Tooltip("Fraction of ground acceleration applied while airborne, so air control feels lighter than running.")]
+    [Range(0f, 1f)]
+    public float airControl = 0.65f;
+
     // ------------------------- Runtime State -------------------------
 
     private readonly PlayerInputBuffer input = new PlayerInputBuffer();
@@ -137,6 +147,24 @@ public sealed class Player : MonoBehaviour
 
         facingDirection = direction;
         cachedTransform.localScale = new Vector3(facingDirection, 1f, 1f);
+    }
+
+    /// <summary>
+    /// Ramps the rigidbody's horizontal velocity toward <paramref name="targetSpeed"/> instead of
+    /// snapping to it. This is what gives movement weight: speed builds up and bleeds off rather
+    /// than starting and stopping instantly. Airborne acceleration is scaled by <see cref="airControl"/>.
+    /// </summary>
+    public void MoveHorizontally(float targetSpeed)
+    {
+        float rate = Mathf.Approximately(targetSpeed, 0f) || Mathf.Sign(targetSpeed) != Mathf.Sign(rb.linearVelocity.x)
+            ? deceleration
+            : acceleration;
+
+        if (!isGrounded)
+            rate *= airControl;
+
+        float x = Mathf.MoveTowards(rb.linearVelocity.x, targetSpeed, rate * Time.fixedDeltaTime);
+        rb.linearVelocity = new Vector2(x, rb.linearVelocity.y);
     }
 
     public void OnMove(InputValue value) => input.SetMove(value.Get<Vector2>());

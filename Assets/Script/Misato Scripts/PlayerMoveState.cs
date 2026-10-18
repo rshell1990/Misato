@@ -8,6 +8,11 @@ public class PlayerMoveState : PlayerState
     public override void Enter()
     {
         base.Enter();
+
+        // Entering the move state always comes from a stop, where the idle state has
+        // already shed the leftover speed. Nudge the body along instead of waiting for
+        // the first physics tick, so a direction tap reacts immediately.
+        player.MoveHorizontally(Player.InputDeadzone * player.facingDirection);
     }
 
 
@@ -47,8 +52,11 @@ public class PlayerMoveState : PlayerState
     {
         base.FixedUpdate();
 
+        // Every frame, not only the first: the target keeps tracking the sprint button,
+        // so toggling run mid-stride ramps between walk and run speed smoothly instead
+        // of stepping the velocity by 3 units in a single physics tick.
         float speed = RunPressed ? player.runSpeed : player.walkSpeed;
-        rb.linearVelocity = new Vector2(speed * player.facingDirection, rb.linearVelocity.y);
+        player.MoveHorizontally(speed * player.facingDirection);
     }
 
 

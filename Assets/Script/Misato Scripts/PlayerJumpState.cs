@@ -21,7 +21,10 @@ public class PlayerJumpState : PlayerState
     {
         base.Update();
 
-        if (player.isGrounded && rb.linearVelocity.y < 0)
+        // Land as soon as the player is grounded and no longer rising. Requiring
+        // strictly negative velocity could dead-lock the state machine when the
+        // physics step settles the player at exactly zero vertical velocity.
+        if (player.isGrounded && rb.linearVelocity.y <= 0)
             player.ChangeState(player.idleState);
     }
 
@@ -38,10 +41,10 @@ public class PlayerJumpState : PlayerState
         }
 
         float speed = RunPressed ? player.runSpeed : player.walkSpeed;
-        float horizontalVelocity = Mathf.Abs(MoveInput.x) > Player.InputDeadzone
+        float targetSpeed = Mathf.Abs(MoveInput.x) > Player.InputDeadzone
             ? speed * (MoveInput.x > 0f ? 1f : -1f)
             : 0f;
-        rb.linearVelocity = new Vector2(horizontalVelocity, rb.linearVelocity.y);
+        player.MoveHorizontally(targetSpeed);
     }
 
 

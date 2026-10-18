@@ -8,6 +8,7 @@ using UnityEngine.UI;
 public sealed class GameFlow : MonoBehaviour
 {
     public const string MainMenuScene = "MainMenu";
+    public const string TutorialScene = "TutorialScene";
     public const string GameplayScene = "SampleScene";
 
     public bool IsGameOver { get; private set; }
@@ -88,7 +89,12 @@ public sealed class GameFlow : MonoBehaviour
     }
 
     public void MainMenu() => LoadScene(MainMenuScene);
-    public void Play() => LoadScene(GameplayScene);
+
+    /// <summary>
+    /// Starts a new game. New games open the placeholder first level that
+    /// introduces the controls, which then hands off to the gameplay scene.
+    /// </summary>
+    public void Play() => LoadScene(Application.CanStreamedLevelBeLoaded(TutorialScene) ? TutorialScene : GameplayScene);
 
     public void Quit()
     {
